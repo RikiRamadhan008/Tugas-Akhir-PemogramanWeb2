@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MyLaundry — Sistem Manajemen Laundry
 
 Identitas Pengembang
