@@ -1,7 +1,4 @@
-# Tugas-Akhir-PemogramanWeb2
-Sistem Manajemen Laundry (MyLaundry-Web)
-
-# MyLaundry — Sistem Manajemen Laundry
+# MyLaundry — Sistem Manajemen Laundry (Web)
 
 Identitas Mahasiswa
 
@@ -310,7 +307,7 @@ Hasil pengujian aktual: **10 tests passed (131 assertions)**.
 
 ## Author
 
-**Riki Ramadhan**  
-MyLaundry Web — 2026
+Riki Ramadhan 
+(MyLaundry Web — 2026)
 =======
 
