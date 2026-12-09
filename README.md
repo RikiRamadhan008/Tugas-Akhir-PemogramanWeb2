@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MyLaundry — Sistem Manajemen Laundry
 
 Identitas Pengembang
@@ -310,3 +311,7 @@ Hasil pengujian aktual: **10 tests passed (131 assertions)**.
 **Riki Ramadhan**  
 NIM : 231011400777  
 MyLaundry Web — 2026
+=======
+# Tugas-Akhir-PemogramanWeb2
+Sistem Manajemen Laundry (MyLaundry-Web)
+>>>>>>> fabf9eb3af78e2686b21fce3e31ac956d01b315f
