@@ -313,4 +313,3 @@ MyLaundry Web — 2026
 =======
 # Tugas-Akhir-PemogramanWeb2
 Sistem Manajemen Laundry (MyLaundry-Web)
->>>>>>> fabf9eb3af78e2686b21fce3e31ac956d01b315f
