@@ -1,6 +1,9 @@
+# Tugas-Akhir-PemogramanWeb2
+Sistem Manajemen Laundry (MyLaundry-Web)
+
 # MyLaundry — Sistem Manajemen Laundry
 
-Identitas Pengembang
+Identitas Mahasiswa
 
 - **Nama** : Riki Ramadhan
 - **NIM** : 231011400777
@@ -308,8 +311,6 @@ Hasil pengujian aktual: **10 tests passed (131 assertions)**.
 ## Author
 
 **Riki Ramadhan**  
-NIM : 231011400777  
 MyLaundry Web — 2026
 =======
-# Tugas-Akhir-PemogramanWeb2
-Sistem Manajemen Laundry (MyLaundry-Web)
+
